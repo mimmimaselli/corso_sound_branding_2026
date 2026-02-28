@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand is in Love with Music! - Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-blue: #00f2ff;
+            --neon-pink: #ff007f;
+            --bg-dark: #050505;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .syncopate { font-family: 'Syncopate', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .neon-border {
+            border: 1px solid rgba(0, 242, 255, 0.3);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+        }
+        .sound-wave {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            height: 40px;
+        }
+        .bar {
+            width: 4px;
+            background: var(--neon-blue);
+            border-radius: 2px;
+            animation: pulse 1.2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { height: 10px; }
+            50% { height: 35px; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Sezione Hero -->
+    <header class="max-w-6xl mx-auto mb-20 text-center pt-10">
+        <div class="sound-wave justify-center mb-6">
+            <div class="bar" style="animation-delay: 0.1s"></div>
+            <div class="bar" style="animation-delay: 0.3s"></div>
+            <div class="bar" style="animation-delay: 0.5s"></div>
+            <div class="bar" style="animation-delay: 0.2s"></div>
+            <div class="bar" style="animation-delay: 0.4s"></div>
+            <div class="bar" style="animation-delay: 0.6s"></div>
+        </div>
+        <h1 class="syncopate text-4xl md:text-7xl font-bold mb-4 tracking-tighter">
+            BRAND IS IN <br>
+            <span class="gradient-text">LOVE WITH MUSIC</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-400 font-light max-w-2xl mx-auto">
+            Dallo Storytelling al Sonic Ecosystem: la musica e il suono nelle strategie di comunicazione dei brand.
+        </p>
+    </header>
+
+    <!-- Card Biografia -->
+    <section class="max-w-5xl mx-auto mb-24">
+        <div class="neon-border bg-white/5 p-8 rounded-3xl flex flex-col md:flex-row items-center gap-10">
+            <div class="w-48 h-48 rounded-full bg-gradient-to-tr from-cyan-500 to-pink-500 flex-shrink-0 flex items-center justify-center text-4xl font-bold syncopate border-4 border-black">
+                MM
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold mb-2 syncopate">Mimmi Maselli</h2>
+                <p class="text-cyan-400 font-semibold mb-4 uppercase tracking-widest text-sm">Music Supervisor & Sound Branding Advisor</p>
+                <p class="text-gray-300 leading-relaxed italic">
+                    "Consulente musicale, esperto di sound branding e deejay con un background solido: una laurea in Scienze della Comunicazione, un Master in Comunicazione Musicale e l’esperienza come Marketing Coordinator in MTV Italia. Creo identità sonore per brand, spazi, eventi e contenuti."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Punti Chiave -->
+    <section class="max-w-6xl mx-auto mb-32">
+        <h3 class="syncopate text-2xl mb-12 border-b border-gray-800 pb-4">PERCHÉ QUESTO CORSO?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 bg-white/5 rounded-2xl hover:bg-white/10 transition-all group border-t-2 border-pink-500">
+                <div class="text-pink-500 text-4xl mb-6">01</div>
+                <h4 class="text-xl font-bold mb-4 syncopate group-hover:text-pink-500">Brand Consistency</h4>
+                <p class="text-gray-400">Sound e musica sono asset fondamentali per dare consistenza e posizionamento al brand, lavorando a livelli inconsci per creare un'identità unica e memorabile.</p>
+            </div>
+            <div class="p-8 bg-white/5 rounded-2xl hover:bg-white/10 transition-all group border-t-2 border-cyan-500">
+                <div class="text-cyan-500 text-4xl mb-6">02</div>
+                <h4 class="text-xl font-bold mb-4 syncopate group-hover:text-cyan-500">ROI Sonoro</h4>
+                <p class="text-gray-400">Il suono non è decorazione, è performance. Aumenta la fiducia, il ricordo e guida le decisioni d'acquisto.</p>
+            </div>
+            <div class="p-8 bg-white/5 rounded-2xl hover:bg-white/10 transition-all group border-t-2 border-pink-500">
+                <div class="text-pink-500 text-4xl mb-6">03</div>
+                <h4 class="text-xl font-bold mb-4 syncopate group-hover:text-pink-500">Ecosistema 2026</h4>
+                <p class="text-gray-400">Dal sonic logo al sonic ecosystem: coerenza audio su social, retail, UX e Intelligenza Artificiale.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap del Workshop -->
+    <section class="max-w-4xl mx-auto mb-32 bg-gradient-to-b from-transparent to-cyan-900/10 p-10 rounded-3xl border border-white/10">
+        <h3 class="syncopate text-2xl mb-12 text-center">LA ROADMAP DEL WORKSHOP</h3>
+        <div class="space-y-12">
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-12 h-12 rounded-full border border-pink-500 flex items-center justify-center font-bold">1</div>
+                <div>
+                    <h5 class="font-bold text-xl mb-2">Musica, Uomo & Mente</h5>
+                    <p class="text-gray-400">Perché siamo creature musicali. Come le frequenze influiscono sui processi mentali, attivano l'empatia e diventano la colonna sonora vitale della nostra esistenza.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-12 h-12 rounded-full border border-cyan-500 flex items-center justify-center font-bold">2</div>
+                <div>
+                    <h5 class="font-bold text-xl mb-2">Archeologia & Mito</h5>
+                    <p class="text-gray-400">Dalle Wheaties (1926) ai rintocchi "immortali" di Intel e Netflix. Dal sound logo allo spot, dal branded content al podcast: le case history di ieri e oggi che hanno lasciato un segno indelebile.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-12 h-12 rounded-full border border-pink-500 flex items-center justify-center font-bold">3</div>
+                <div>
+                    <h5 class="font-bold text-xl mb-2">Il DNA Sonoro</h5>
+                    <p class="text-gray-400">Analisi strategica: genere, timbro, BPM e mood. Tradurre i valori di marca in frequenze udibili e memorabili.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-12 h-12 rounded-full border border-cyan-500 flex items-center justify-center font-bold">4</div>
+                <div>
+                    <h5 class="font-bold text-xl mb-2">Audio Strategy & Storytelling</h5>
+                    <p class="text-gray-400">Audio strategy per social, retail e storytelling di marca. Quali e quanti sono i punti di contatto da considerare in una efficace sonic strategy a 360°.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-12 h-12 rounded-full border border-pink-500 flex items-center justify-center font-bold">5</div>
+                <div>
+                    <h5 class="font-bold text-xl mb-2">AI & Future Trends</h5>
+                    <p class="text-gray-400">L'impatto dell'AI generativa e dello spatial audio. Misurare la performance del suono nel 2026.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Work -->
+    <section class="max-w-6xl mx-auto mb-32 text-center">
+        <div class="p-1 rounded-3xl bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500">
+            <div class="bg-black rounded-[20px] p-12">
+                <h3 class="syncopate text-3xl font-bold mb-6">PROJECT WORK: LET'S PLAY!</h3>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto mb-10">
+                    Non solo teoria: gli studenti lavoreranno su un brief reale per ideare il DNA sonoro, il sound logo e la strategia di lancio a 360°.
+                </p>
+                <div class="inline-block px-10 py-4 bg-white text-black font-extrabold uppercase tracking-widest rounded-full hover:scale-105 transition-transform cursor-default">
+                    Identità sonora della Business School
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-6xl mx-auto pt-20 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-10">
+        <div class="text-left">
+            <p class="syncopate text-sm tracking-widest text-gray-500 mb-2">PRESENTATO DA</p>
+            <p class="text-2xl font-bold">Mimmi Maselli</p>
+            <p class="text-cyan-500">Sound Branding Expert</p>
+        </div>
+        <div class="text-center md:text-right">
+            <p class="text-gray-500 italic max-w-sm ml-auto">
+                "Un brand senza voce è un'occasione persa: il suono è la connessione più profonda che puoi creare con la tua audience."
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
